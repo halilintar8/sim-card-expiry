@@ -7,14 +7,14 @@ plugins {
 
 android {
     namespace = "com.halilintar8.simexpiry"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.halilintar8.simexpiry"
         minSdk = 24
-        targetSdk = 35
-        versionCode = 7
-        versionName = "3.7"
+        targetSdk = 36
+        versionCode = 8
+        versionName = "3.8"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
